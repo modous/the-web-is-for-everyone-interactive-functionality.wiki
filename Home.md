@@ -44,6 +44,27 @@ Ook wil ik activiteiten laten zien die horen bij het boek waar je op hebt geklik
 
 
 
+# Bouwen
+
+Het is mij gelukt om 1 boek te laten zien met alle data van de boek die je aanklikt. Dit deed ik door het goed opstellen van de URL en de OBA ID mee te geven:
+
+'''<% results.forEach(result => { %>
+   <a href="/detail?id=<%= result.id %>">
+    <article class="boek">
+        
+        <img class="imageAnimatie" src="<%= result.coverimages %>" alt="boek">
+
+       <h2> <%= result.titles[0] %></h2>
+    </article>
+    </a>
+
+   <% }) %>'''
+
+Hieronder zie je hoe ik de URL opmaak naar waar de data gestuurd moet worden als je een bepaalde boek reserveerd:
+
+<img width="391" alt="image" src="https://user-images.githubusercontent.com/34092733/230610513-d3ee5481-7484-4937-b909-01f6a3445a2b.png">
+
+
 
 # Testen
 
