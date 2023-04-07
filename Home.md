@@ -99,8 +99,26 @@ Hieronder zie je hoe ik de Json post en de URL  en data meegeef. Ook wordt er ee
 
 
 
-
-
 # Testen
+Ik heb een met Lighthouse een test uitgevoerd op accesibility en performance. Dit is uit de test gekomen:
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/34092733/229355522-f780e29c-774a-450c-aeef-11fbfc6f9b8e.png">
+
+
+## performance
+Dit zijn de statistieken die ik terug kreeg van de performance van mijn website:
+
+<img width="558" alt="image" src="https://user-images.githubusercontent.com/34092733/229355615-cbc612a6-1273-4f99-9ed2-96ef5d4e3bee.png">
+
+
+## accesibility
+Dit is wat ik terug kreeg over de accesibility van mijn website:
+
+<img width="560" alt="image" src="https://user-images.githubusercontent.com/34092733/229355681-e770444f-e5b2-44d0-9ee0-7b83ef744cd4.png">
+
+Ook heb ik mijn website getest op verschillende devices. Zoals een oude telefoon en een tablet. Andere klasgenoten heb ik ook mijn website laten testen om te kijken of zij nog feedback hadden.
 
 <img width="482" alt="image" src="https://user-images.githubusercontent.com/34092733/229078290-c3bf7c35-6c25-4df2-b77d-f70e6861267a.png">
+
+
+
