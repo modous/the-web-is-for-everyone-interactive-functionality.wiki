@@ -1,4 +1,50 @@
 Welcome to the the-web-is-for-everyone-interactive-functionality wiki!
 
 
+# Analyseren
+
+Ik ben bij de OBA gebleven als opdrachtgever. En koos ik de USER STORY #20: Als OBA lid wil ik na het zoeken details van een boek kunnen bekijken, om te beoordelen of ik het boek wil lezen. 
+
+Ik ga verder met de server side rendering opdracht.
+
+Dit is het miro bord met alle user storys:
+
+<img width="678" alt="image" src="https://user-images.githubusercontent.com/34092733/229354770-8dc59baf-c241-42e9-9e9c-501a5bb38849.png">
+
+
+Ik heb in de DOD gekeken om te kijken wat ik allemaal af moest hebben om klaar te zijn.
+
+Dit zijn de punten waar je dus op moet letten bij het maken van deze opdracht:
+
+ - Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML
+ - Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)
+ - Je website is online gepubliceerd
+ - Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
+ - Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
+ - Je hebt comments in je Node-code waarmee de server-side code is uitgelegd
+ - Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast
+
+
+# Ontwerpen
+
+Tijdens de briefing werd er door de opdrachtgever verteld dat Netflix had gewonnen met hun design, dus koos ik ervoor om een slider te maken van mijn boeken. Ook wil ik de boeken klikbaar maken om zo meer informatie te kunnen zien over het boek en wellicht activiteiten die er bij horen.
+
+Ik ben toen begonnen met schetsen en dit is mijn design uiteindelijk geworden:
+
+Dit is de homepagina met boeken waar je kan zoeken op boeken:
+
+<img width="523" alt="image" src="https://user-images.githubusercontent.com/34092733/224320166-22252353-69e8-436e-ae8c-911a5d21dbbc.png">
+
+Je gaat naar deze pagina wanneer er op een boek wordt geklikt:
+
+<img width="485" alt="image" src="https://user-images.githubusercontent.com/34092733/224320250-7b2236a4-ed40-44a1-85b7-c0373fe709e8.png">
+
+
+Ook wil ik activiteiten laten zien die horen bij het boek waar je op hebt geklikt, alleen moet ik nog even kijken waar ik die activiteiten ga laten zien.
+
+
+
+
+# Testen
+
 <img width="482" alt="image" src="https://user-images.githubusercontent.com/34092733/229078290-c3bf7c35-6c25-4df2-b77d-f70e6861267a.png">
