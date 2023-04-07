@@ -48,7 +48,7 @@ Ook wil ik activiteiten laten zien die horen bij het boek waar je op hebt geklik
 
 Het is mij gelukt om 1 boek te laten zien met alle data van de boek die je aanklikt. Dit deed ik door het goed opstellen van de URL en de OBA ID mee te geven:
 
-'''
+'''ejs
 <% results.forEach(result => { %>
    <a href="/detail?id=<%= result.id %>">
     <article class="boek">
@@ -60,7 +60,6 @@ Het is mij gelukt om 1 boek te laten zien met alle data van de boek die je aankl
     </a>
 
    <% }) %>
-
 '''
 
 Hieronder zie je hoe ik de URL opmaak naar waar de data gestuurd moet worden als je een bepaalde boek reserveerd:
