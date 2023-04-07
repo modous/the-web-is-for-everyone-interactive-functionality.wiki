@@ -64,7 +64,7 @@ Het is mij gelukt om 1 boek te laten zien met alle data van de boek die je aankl
 
 Hieronder zie je hoe ik de URL opmaak naar waar de data gestuurd moet worden als je een bepaalde boek reserveerd:
 
-```
+```js
 //Hiermee reserveer ik en stuur ik data naar de API
 app.post('/reserveer', (request, response) => {
   //De gestuurde data gaat naar de volgende URL:
@@ -74,7 +74,7 @@ app.post('/reserveer', (request, response) => {
 
 Hieronder zie je hoe ik de Json post en de URL  en data meegeef. Ook wordt er een check gedaan voor als er wel of geen ID is. Als er geen ID is dan wordt de data niet gepost en kom je op een errorpagina:
 
-```ejs
+```js
  postJson(url, request.body).then((data) => {
     let newReservering = { ... request.body }
 
