@@ -48,7 +48,7 @@ Ook wil ik activiteiten laten zien die horen bij het boek waar je op hebt geklik
 
 Het is mij gelukt om 1 boek te laten zien met alle data van de boek die je aanklikt. Dit deed ik door het goed opstellen van de URL en de OBA ID mee te geven:
 
-'''ejs
+```ejs
 <% results.forEach(result => { %>
    <a href="/detail?id=<%= result.id %>">
     <article class="boek">
@@ -60,22 +60,21 @@ Het is mij gelukt om 1 boek te laten zien met alle data van de boek die je aankl
     </a>
 
    <% }) %>
-'''
+```
 
 Hieronder zie je hoe ik de URL opmaak naar waar de data gestuurd moet worden als je een bepaalde boek reserveerd:
 
-'''
+```
 //Hiermee reserveer ik en stuur ik data naar de API
 app.post('/reserveer', (request, response) => {
   //De gestuurde data gaat naar de volgende URL:
   const postUrl = 'https://api.oba.fdnd.nl/api/v1/'
   const url = `${postUrl}reserveringen`
-
-'''
+```
 
 Hieronder zie je hoe ik de Json post en de URL  en data meegeef. Ook wordt er een check gedaan voor als er wel of geen ID is. Als er geen ID is dan wordt de data niet gepost en kom je op een errorpagina:
 
-'''
+```ejs
  postJson(url, request.body).then((data) => {
     let newReservering = { ... request.body }
 
@@ -96,8 +95,7 @@ Hieronder zie je hoe ik de Json post en de URL  en data meegeef. Ook wordt er ee
       }
       console.log(JSON.stringify(data.id));
   })
-
-'''
+```
 
 
 
