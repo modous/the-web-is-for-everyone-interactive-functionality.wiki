@@ -48,7 +48,8 @@ Ook wil ik activiteiten laten zien die horen bij het boek waar je op hebt geklik
 
 Het is mij gelukt om 1 boek te laten zien met alle data van de boek die je aanklikt. Dit deed ik door het goed opstellen van de URL en de OBA ID mee te geven:
 
-'''<% results.forEach(result => { %>
+'''
+<% results.forEach(result => { %>
    <a href="/detail?id=<%= result.id %>">
     <article class="boek">
         
@@ -58,11 +59,45 @@ Het is mij gelukt om 1 boek te laten zien met alle data van de boek die je aankl
     </article>
     </a>
 
-   <% }) %>'''
+   <% }) %>
+'''
 
 Hieronder zie je hoe ik de URL opmaak naar waar de data gestuurd moet worden als je een bepaalde boek reserveerd:
 
-<img width="391" alt="image" src="https://user-images.githubusercontent.com/34092733/230610513-d3ee5481-7484-4937-b909-01f6a3445a2b.png">
+'''
+//Hiermee reserveer ik en stuur ik data naar de API
+app.post('/reserveer', (request, response) => {
+  //De gestuurde data gaat naar de volgende URL:
+  const postUrl = 'https://api.oba.fdnd.nl/api/v1/'
+  const url = `${postUrl}reserveringen`
+'''
+
+Hieronder zie je hoe ik de Json post en de URL  en data meegeef. Ook wordt er een check gedaan voor als er wel of geen ID is. Als er geen ID is dan wordt de data niet gepost en kom je op een errorpagina:
+
+'''
+ postJson(url, request.body).then((data) => {
+    let newReservering = { ... request.body }
+
+    //In de data zit een data.id Hiermee check ik of er een ID aanwezig is voor een boek dat nog niet geresereerd is.
+    if (data.data.id) {
+      console.log("bliep");
+      response.redirect('/') 
+    } else {
+      //Als het boek al gereserveerd is dan heeft data.data.id geen id meer en krijg je dus een error message.
+      console.log("errorrrs")
+        const errormessage = `${data.message}: Mogelijk komt dit door het id die al bestaat.`;
+        const newData = {
+          error: errormessage,
+          values: newReservering,
+        };
+        //hiermee stuur ik de gebruiker daar de error pagina.
+        response.render("error", newData);
+      }
+      console.log(JSON.stringify(data.id));
+  })
+'''
+
+
 
 
 
